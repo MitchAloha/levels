@@ -1,0 +1,170 @@
+[
+    {
+    "level":1, "levelLabel":"Level 1", "lc":"lv1",
+    "q":"The scale is balanced. Click any object to remove it — the scale will tilt! Remove the matching object from the other side to re-balance. Isolate ONE cube to find its weight. (Each sphere = 10g)",
+    "left":[
+      {"id":"Lc1","type":"cube",   "lbl":"?",   "v":20, "unk":true},
+      {"id":"Lc2","type":"cube",   "lbl":"?",   "v":20, "unk":true},
+      {"id":"Lc3","type":"cube",   "lbl":"?",   "v":20, "unk":true},
+      {"id":"Ls1","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Ls2","type":"sphere", "lbl":"10g", "v":10, "unk":false}
+    ],
+    "right":[
+      {"id":"Rc1","type":"cube",   "lbl":"?",   "v":20, "unk":true},
+      {"id":"Rc2","type":"cube",   "lbl":"?",   "v":20, "unk":true},
+      {"id":"Rs1","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Rs2","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Rs3","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Rs4","type":"sphere", "lbl":"10g", "v":10, "unk":false}
+    ],
+    "unkLbl":"cube", "ans":20,
+    "expl":"3x + 20 = 2x + 40 → x = 20g. By removing 2 cubes and 2 spheres from both sides you're applying the first principle of equations!"
+  },
+  {
+    "level":1, "levelLabel":"Level 1", "lc":"lv1",
+    "q":"The scale is balanced. Click any object to remove it — the scale will tilt! Remove the matching object from the other side to re-balance. Isolate ONE cube to find its weight. (Each sphere = 10g)",
+    "left":[
+      {"id":"Lc1","type":"cube",   "lbl":"?",   "v":10, "unk":true},
+      {"id":"Lc2","type":"cube",   "lbl":"?",   "v":10, "unk":true},
+      {"id":"Lc3","type":"cube",   "lbl":"?",   "v":10, "unk":true},
+      {"id":"Ls1","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Ls2","type":"sphere", "lbl":"10g", "v":10, "unk":false}
+    ],
+    "right":[
+      {"id":"Rc1","type":"cube",   "lbl":"?",   "v":10, "unk":true},
+      {"id":"Rc2","type":"cube",   "lbl":"?",   "v":10, "unk":true},
+      {"id":"Rs1","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Rs2","type":"sphere", "lbl":"10g", "v":10, "unk":false},
+      {"id":"Rs3","type":"sphere", "lbl":"10g", "v":10, "unk":false}
+    ],
+    "unkLbl":"cube", "ans":10,
+    "expl":"3x + 20 = 2x + 30 → x = 10g. By removing 2 cubes and 2 spheres from both sides you're applying the first principle of equations!"
+  },
+  {
+    "level":2, "levelLabel":"Level 2", "lc":"lv2",
+    "q":"Left: 2 triangles + 1 cube. Right: 2 triangles + 3 spheres (5g each). Remove the triangles from both sides. What does the cube weigh?",
+    "left":[
+      {"id":"Lt1","type":"triangle", "lbl":"20g", "v":20, "unk":false},
+      {"id":"Lt2","type":"triangle", "lbl":"20g", "v":20, "unk":false},
+      {"id":"Lc1","type":"cube",   "lbl":"?",  "v":15, "unk":true}
+    ],
+    "right":[
+      {"id":"Rt1","type":"triangle", "lbl":"20g", "v":20, "unk":false},
+      {"id":"Rt2","type":"triangle", "lbl":"20g", "v":20, "unk":false},
+      {"id":"Rs1","type":"sphere", "lbl":"5g", "v":5, "unk":false},
+      {"id":"Rs2","type":"sphere", "lbl":"5g", "v":5, "unk":false},
+      {"id":"Rs3","type":"sphere", "lbl":"5g", "v":5, "unk":false}
+    ],
+    "unkLbl":"cube", "ans":15,
+    "expl":"Remove both triangles: cube = 3×5g = 15g. Equation: x + 2×20 = 3×5 + 2×20 → x = 15g!"
+  },
+  {
+    "level":2, "levelLabel":"Level 2", "lc":"lv2",
+    "q":"Left: 3 cubes + 2 spheres. Right: 1 cube + 4 spheres (6g each). Remove 1 cube and 2 spheres from both sides to isolate 2 cubes. What does ONE cube weigh?",
+    "left":[
+      {"id":"Lc1","type":"cube",  "lbl":"?", "v":6,"unk":true},
+      {"id":"Lc2","type":"cube",  "lbl":"?", "v":6,"unk":true},
+      {"id":"Lc3","type":"cube",  "lbl":"?", "v":6,"unk":true},
+      {"id":"Ls1","type":"sphere","lbl":"6g", "v":6,"unk":false},
+      {"id":"Ls2","type":"sphere","lbl":"6g", "v":6,"unk":false}
+    ],
+    "right":[
+      {"id":"Rc1","type":"cube",  "lbl":"?", "v":6,"unk":true},
+      {"id":"Rs1","type":"sphere","lbl":"6g", "v":6,"unk":false},
+      {"id":"Rs2","type":"sphere","lbl":"6g", "v":6,"unk":false},
+      {"id":"Rs3","type":"sphere","lbl":"6g", "v":6,"unk":false},
+      {"id":"Rs4","type":"sphere","lbl":"6g", "v":6,"unk":false}
+    ],
+    "unkLbl":"cube", "ans":6,
+    "expl":"3x + 12 = x + 24 → 2x = 12 → x = 6g. Each cube weighs 6g!"
+  },
+  {
+    "level":2, "levelLabel":"Level 2", "lc":"lv2",
+    "q":"Left: 4 cubes + 1 triangle. Right: 2 cubes + 3 triangles (8g each). Remove 2 cubes and 1 triangle from both sides. What does ONE cube weigh?",
+    "left":[
+      {"id":"Lc1","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Lc2","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Lc3","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Lc4","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Lt1","type":"triangle","lbl":"8g", "v":8,"unk":false}
+    ],
+    "right":[
+      {"id":"Rc1","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Rc2","type":"cube",    "lbl":"?", "v":8,"unk":true},
+      {"id":"Rt1","type":"triangle","lbl":"8g", "v":8,"unk":false},
+      {"id":"Rt2","type":"triangle","lbl":"8g", "v":8,"unk":false},
+      {"id":"Rt3","type":"triangle","lbl":"8g", "v":8,"unk":false}
+    ],
+    "unkLbl":"cube", "ans":8,
+    "expl":"4x + 8 = 2x + 24 → 2x = 16 → x = 8g. Classic two-step equation!"
+  },
+  {
+    "level":2, "levelLabel":"Level 2", "lc":"lv2",
+    "q":"Left: 5 spheres + 2 cubes. Right: 3 spheres + 4 cubes (sphere=4g). Remove 2 cubes and 3 spheres from both sides. What does ONE cube weigh?",
+    "left":[
+      {"id":"Ls1","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls2","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls3","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls4","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls5","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Lc1","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Lc2","type":"cube",  "lbl":"?", "v":4,"unk":true}
+    ],
+    "right":[
+      {"id":"Rs1","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rs2","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rs3","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rc1","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc2","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc3","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc4","type":"cube",  "lbl":"?", "v":4,"unk":true}
+    ],
+    "unkLbl":"cube", "ans":4,
+    "expl":"5s + 2x = 3s + 4x → 20 + 2x = 12 + 4x → 8 = 2x → x = 4g!"
+  },
+  {
+    "level":2, "levelLabel":"Level 2", "lc":"lv2",
+    "q":"Left: 5 spheres + 2 cubes. Right: 3 spheres + 4 cubes (sphere=4g). Remove 2 cubes and 3 spheres from both sides. What does ONE cube weigh?",
+    "left":[
+      {"id":"Ls1","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls2","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls3","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls4","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Ls5","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Lc1","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Lc2","type":"cube",  "lbl":"?", "v":4,"unk":true}
+    ],
+    "right":[
+      {"id":"Rs1","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rs2","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rs3","type":"sphere","lbl":"4g", "v":4,"unk":false},
+      {"id":"Rc1","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc2","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc3","type":"cube",  "lbl":"?", "v":4,"unk":true},
+      {"id":"Rc4","type":"cube",  "lbl":"?", "v":4,"unk":true}
+    ],
+    "unkLbl":"cube", "ans":4,
+    "expl":"5s + 2x = 3s + 4x → 20 + 2x = 12 + 4x → 8 = 2x → x = 4g!"
+  },
+  {
+    "level":3, "levelLabel":"Level 3 — Weights", "lc":"lv3",
+    "q":"Left: 1 weight of 50g + 1 weight of 30g. Right: 1 weight of 80g, 1 weight of 50g and 1 of 30g. The scale is balanced — check! Now remove 50g weights and figure out the missing relationship.",
+    "left":[
+      {"id":"L_w1","type":"weight","lbl":"50g", "v":50,"unk":false},
+      {"id":"L_w2","type":"weight","lbl":"30g", "v":30,"unk":false},
+      {"id":"L_c1","type":"cube",  "lbl":"?", "v":40,"unk":true},
+      {"id":"L_c2","type":"cube",  "lbl":"?", "v":40,"unk":true},
+      {"id":"L_c3","type":"cube",  "lbl":"?", "v":40,"unk":true},
+      {"id":"L_c4","type":"cube",  "lbl":"?", "v":40,"unk":true}
+    ],
+    "right":[
+      {"id":"R_w1","type":"weight","lbl":"80g", "v":80,"unk":false},
+      {"id":"R_w2","type":"weight","lbl":"50g", "v":50,"unk":false},
+      {"id":"R_w3","type":"weight","lbl":"30g", "v":30,"unk":false},
+      {"id":"R_c1","type":"cube",  "lbl":"?", "v":40,"unk":true},
+      {"id":"R_c2","type":"cube",  "lbl":"?", "v":40,"unk":true}
+    ],
+    "unkLabel":"cube", "ans": 40,
+    "expl":"4x + 50 + 30 =  80 + 50 + 30 + 2x → 2x = 80 → x = 40g!"
+  }
+]
